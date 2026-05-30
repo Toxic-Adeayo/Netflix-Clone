@@ -1,0 +1,694 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000;
+}
+
+/* --- Background Image setup ---  */
+.image-bg {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.914), rgba(0, 0, 0, 0.818)), url(http://127.0.0.1:5506/Netflix%20background%20img.jpg);
+    width: 1366px;
+    height: 590px;
+    position: absolute;
+}
+
+/* --- Navbar (netflix and sign) ---  */
+.navbar {
+    color: #E50914;
+    font-weight: 700;
+    padding: 3px 80px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* --- Netflix Image width setup ---  */
+.navbar img {
+    width: 200px;
+}
+
+/* Texts on the image  */
+.navbar h5 {
+    background-color: #E50914;
+    color: white;
+    font-size: 15px;
+    border-radius: 4px;
+    padding: 5px 10px;
+    margin-top: 20px;
+    margin-right: 60px;
+}
+
+
+
+.navbar h5:hover {
+    background-color: #C11119;
+    cursor: pointer;
+}
+
+.navbar-text h1 {
+    position: relative;
+    color: white;
+    text-align: center;
+    font-size: 50px;
+    font-weight: 900;
+    top: 240px;
+}
+
+.navbar-text p {
+    position: relative;
+    text-align: center;
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+    top: 245px;
+}
+
+.ready-to-watch p {
+    position: relative;
+    text-align: center;
+    font-weight: 500;
+    color: white;
+    top: 270px;
+    font-size: 15px;
+}
+
+.email-flex {
+    display: flex;
+    justify-content: space-between;
+}
+
+.input-email {
+    position: relative;
+    color: white;
+    padding: 10px 55px;
+    top: 290px;
+    left: 460px;
+    border-radius: 4px;
+    background-color: transparent;
+    border: 1px solid rgb(58, 54, 54);
+    text-align: left;
+}
+
+.input-email-started {
+    position: relative;
+    color: white;
+    background-color: #E50914;
+    padding: 10px 40px;
+    border-radius: 4px;
+    top: 290px;
+    margin-right: 410px;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.input-email-started:hover {
+    background-color: #C11119;
+}
+
+
+
+/* --- Color Break ---  */
+.color-break {
+    margin-top: 360px;
+    position: relative;
+    margin-bottom: 0;
+}
+
+/* --- Trending Now layout --- */
+.trending {
+    padding: 5px 0;
+    margin: 5px auto;
+    max-width: 1200px;
+}
+
+.trending h2 {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 15px;
+    padding-left: 20px;
+}
+
+.slider-wrapper {
+    position: relative;
+    width: 100%;
+    margin-top: 4px;
+}
+
+/* --- The Scrollable card Container --- */
+.trending-flex {
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.trending-flex::-webkit-scrollbar {
+    display: none;
+}
+
+/* Movie Card flex Box --- */
+.movie-card {
+    display: flex;
+    align-items: flex-end;
+    position: relative;
+    height: 200px;
+     transition: transform 0.5s ease;
+}
+
+.trending-flex img {
+    border-radius: 10px;
+    width: 150px;
+    height: 100%;
+   
+}
+
+.movie-card:hover {
+    transform: scale(1.1);
+}
+
+/* --- Rank Numbers  --- */
+.rank-number {
+    font-size: 110px;
+    font-weight: 900;
+    color: #000000;
+    -webkit-text-stroke: 3px white;
+    margin-right: -30px;
+    z-index: 1;
+}
+
+/* Scroll Arrows Jumper  */
+.slide-btn {
+    position: absolute;
+    top: 100px;
+    height: auto;
+    width: auto;
+    padding-bottom: 10px;
+    background: #1A1A1A;
+    color: white;
+    font-size: 50px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    border-radius: 7px;
+
+}
+
+.slide-btn:hover {
+    background: #333333;
+}
+
+.btn-left {
+    left: -24px;
+}
+
+.btn-right {
+    right: -24px;
+}
+
+
+.reasons-to-join {
+    padding: 5px 0;
+    margin: 5px auto;
+    color: white;
+    font-size: 19px;
+    margin-bottom: 15px;
+    padding-left: 100px;
+}
+
+
+/* ---- Resons to watch section ----  */
+.reasons-flex {
+    display: flex;
+    grid-template-columns: 1fr, 1fr, 1fr, 1fr;
+    gap: 10px;
+    color: white;
+    margin: 0px 0px 30px 90px;
+    width: 2000px;
+    height: 200px;
+
+}
+
+.reasons-flex-card {
+    background-color: #1A1F41;
+    border-radius: 20px;
+    padding: 20px 20px 30px 30px;
+}
+
+.reasons-flex-card h3 {
+    font-size: 20px;
+    line-height: 22px;
+}
+
+.reasons-flex-card p {
+    font-size: 10px;
+    color: RGBA(255, 255, 255, 0.7);
+}
+
+.reasons-flex-card img {
+    flex-wrap: wrap;
+    margin-top: 18px;
+    margin-left: 165px;
+}
+
+
+.frequently-asked-question {
+    color: white;
+}
+
+
+/* --- FAQ Section --- */
+.faq-section {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.faq-container {
+    margin: 0 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.faq-item {
+    width: 100%;
+    text-align: left;
+    background-color: #2d2d2d;
+    transition: background-color 0.2s ease;
+}
+
+.faq-item:hover {
+    background-color: #414141;
+}
+
+.faq-header {
+    padding: 12px;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    user-select: none;
+}
+
+.faq-header::-webkit-details-marker {
+    display: none; 
+}
+
+.faq-icon {
+    font-size: 50px;
+    line-height: 1;
+    font-weight: 300;
+    transition: transform 0.2s ease;
+}
+
+.faq-item[open] {
+    background-color: #2d2d2d;
+}
+
+/* Rotates the "+" sign 360 degree when the section drops down */
+.faq-item[open] .faq-icon {
+    transform: rotate(45deg);
+}
+
+/* Text Content Area Base Layout Styling */
+.faq-body {
+    padding: 0 24px 24px 24px;
+    border-top: 1px solid #000000;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #ffffff;
+}
+
+.faq-body p {
+    margin-bottom: 16px;
+}
+
+.faq-body p:last-child {
+    margin-bottom: 0;
+}
+
+
+
+/* Sign in box  */
+.ready-to-watch-two p {
+    position: relative;
+    text-align: center;
+    font-weight: 500;
+    color: white;
+    font-size: 15px;
+}
+
+.input-email-two {
+    position: relative;
+    color: white;
+    padding: 10px 100px;
+    top: 15px;
+    left: 370px;
+    border-radius: 4px;
+    background-color: transparent;
+    border: 1px solid rgb(58, 54, 54);
+    text-align: left;
+}
+
+
+.input-email-started-two {
+    position: relative;
+    color: white;
+    background-color: #E50914;
+    padding: 10px 40px;
+    border-radius: 4px;
+    top: 15px;
+    margin-right: 410px;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+
+
+
+/* --- Netflix Footer Section Styles --- */
+.netflix-footer {
+    background-color: #000000;
+    color: rgba(255, 255, 255, 0.7); /* Muted off-white text color */
+    padding: 70px 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+.footer-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+/* Contact Line  */
+.footer-contact {
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+.footer-contact a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: underline;
+}
+
+.footer-contact a:hover {
+    color: #ffffff;
+}
+
+/* --- Footer Grid --- */
+.footer-links-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+}
+
+/* --- Language Button --- */
+.language-selector-box {
+    margin-bottom: 30px;
+}
+
+.language-dropdown {
+    background-color: rgba(0, 0, 0, 0.4);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 8px 16px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    
+}
+
+.language-dropdown:focus {
+    border-color: #ffffff;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.2);
+}
+
+/* --- Bottom Label Tags --- */
+.footer-country {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 24px;
+}
+
+.footer-recaptcha {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.4);
+    line-height: 1.4;
+}
+
+
+
+
+
+/* ============================================
+   RESPONSIVE DESIGN (Laptop, Tablet, Mobile)
+=========================================== */
+
+/* --- 1. LAPTOP & SMALL SCREENS (Max width: 1400px) --- */
+@media (max-width: 1400px) {
+    .image-bg {
+        width: 100%;
+        position: relative; /* Releasing absolute freeze */
+        height: auto;
+        min-height: 90vh;
+        padding-bottom: 50px;
+    }
+
+    /* Pulling hero elements out of relative layout traps */
+    .navbar-text h1, .navbar-text p, .ready-to-watch p, .input-email, .input-email-started {
+        /* top: 0 !important;
+        left: 0 !important; */
+        margin: 0 auto;
+        position: absolute;
+    }
+
+    .navbar-text {
+        margin-top: 100px;
+    }
+
+    .navbar-text h1 {
+        font-size: 40px;
+        top: 240px;
+        left: 400px;
+    }
+
+    .ready-to-watch {
+        margin-top: 25px;
+        top: 270px;
+    }
+
+    /* Interactive Email Signup Form Container */
+    .email-flex {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        margin-top: 20px;
+        top: 290px;
+        gap: 100px;
+    }
+
+    .input-email {
+        padding: 15px 25px;
+        width: 400px;
+        border-radius: 4px 0 0 4px;
+        border-right: none;
+    }
+
+    .input-email-started {
+        margin-right: 0 !important;
+        padding: 12px 30px;
+        border-radius: 0 4px 4px 0;
+        font-size: 18px;
+    }
+
+    .color-break {
+        margin-top: 0;
+    }
+
+    .color-break img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Fixed Card Row Container Overflows */
+    .reasons-flex {
+        width: auto;
+        max-width: 1200px;
+        margin: 0 auto 30px auto;
+        padding: 0 20px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .reasons-flex-card img {
+        margin-left: auto;
+        display: block;
+    }
+}
+
+/* --- 2. TABLET LAYOUTS (Max width: 768px) --- */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 10px 20px;
+    }
+
+    .navbar img {
+        width: 130px;
+    }
+
+    .navbar h5 {
+        margin-right: 0;
+        margin-top: 10px;
+    }
+
+    .navbar-text h1 {
+        font-size: 32px;
+        padding: 0 15px;
+    }
+
+    .navbar-text p {
+        font-size: 16px;
+    }
+
+    .email-flex {
+        flex-direction: column;
+        padding: 0 40px;
+        gap: 15px;
+    }
+
+    .input-email {
+        width: 100%;
+        border-radius: 4px;
+        border-right: 1px solid rgb(58, 54, 54);
+    }
+
+    .input-email-started {
+        width: auto;
+        border-radius: 4px;
+        justify-content: center;
+    }
+
+    /* Slide buttons are clumsy on touch targets; hide them */
+    .slide-btn {
+        display: none;
+    }
+
+    .trending-flex {
+        padding: 10px;
+        gap: 15px;
+    }
+
+    .reasons-to-join {
+        padding-left: 20px;
+        font-size: 16px;
+    }
+
+    .reasons-flex {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .faq-container {
+        margin: 0 20px;
+    }
+
+    .faq-header {
+        font-size: 16px;
+    }
+
+    .faq-icon {
+        font-size: 35px;
+    }
+
+    /* Bottom Sign-In Form Elements Reset */
+    .input-email-two {
+        left: 0 !important;
+        top: 0 !important;
+        width: 100%;
+        margin-bottom: 15px;
+        border-radius: 4px;
+    }
+
+    .input-email-started-two {
+        top: 0 !important;
+        margin-right: 0 !important;
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Flatten the Footer Columns into 2 rows */
+    .footer-links-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+/* --- 3. MOBILE DEVICES (Max width: 480px) --- */
+@media (max-width: 480px) {
+    .navbar-text h1 {
+        font-size: 26px;
+    }
+
+    .navbar-text p {
+        font-size: 14px;
+    }
+
+    .email-flex {
+        padding: 0 20px;
+    }
+
+    .movie-card {
+        height: 160px;
+    }
+
+    .trending-flex img {
+        width: 110px;
+    }
+
+    .rank-number {
+        font-size: 80px;
+        margin-right: -20px;
+    }
+
+    .footer-links-grid {
+        grid-template-columns: 1fr;
+    }
+}
